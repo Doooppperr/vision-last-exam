@@ -9,10 +9,10 @@
     },
     "serve_2": {
       "bounce_xy": [
-        805,
-        478
+        1291,
+        514
       ],
-      "target_box": "far_left"
+      "target_box": "far_right"
     },
     "serve_3": {
       "bounce_xy": [
@@ -51,10 +51,10 @@
     },
     "serve_8": {
       "bounce_xy": [
-        1150,
-        455
+        943,
+        520
       ],
-      "target_box": "far_right"
+      "target_box": "far_left"
     }
   },
   "tol_px": 40.0,

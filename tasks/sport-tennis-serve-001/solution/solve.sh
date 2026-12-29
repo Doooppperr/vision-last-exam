@@ -10,8 +10,8 @@ cat <<'EOF' > "$workspace/answer.json"
       442
     ],
     "serve_2": [
-      805,
-      478
+      1291,
+      514
     ],
     "serve_3": [
       1019,
@@ -34,8 +34,8 @@ cat <<'EOF' > "$workspace/answer.json"
       459
     ],
     "serve_8": [
-      1150,
-      455
+      943,
+      520
     ]
   }
 }
