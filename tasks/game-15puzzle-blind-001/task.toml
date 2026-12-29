@@ -22,7 +22,7 @@ face_policy = "strict_zero_face"
 audio_removed = true
 video_resolution = "540x400"
 video_fps = 30
-video_duration_sec = 4.733
+video_duration_sec = 4.567
 reward_rule = "binary pass/fail {0, 1}: 1 iff all 16 cells of the 4x4 grid exactly match ground truth (continuous matched_cells/16 logged in report.json)"
 
 [agent]
